@@ -8,7 +8,25 @@
 
 **Multicat** is a plugin for CMF Cotonti that allows a single article (Page module item) to belong to several categories at once. The plugin is implemented entirely through standard Cotonti hooks, requires no changes to the core or the Page module, and provides 100% compatibility with existing extensions.
 
----
+
+___  
+> 
+> 
+> ### [Hosting that just works](https://beget.com/p1479352/hosting/virtual)  
+>   
+> **Dependable hosting for all your websites. Simple, hassle-free, and built to keep things running smoothly.**  
+> Get priority support with my projects when you sign up using my referral link.  
+>   
+>  <a href="https://beget.com/p1479352/hosting/virtual" rel="nofollow"><img width="57" height="57" alt="apple-touch-icon-57x57-precomposed" src="https://github.com/user-attachments/assets/24feef57-0fb1-4707-86e2-355c79af6e30" /></a>   
+>   
+>   
+> ### [Хостинг, который просто работает](https://beget.com/p1479352/hosting/virtual)  
+> **Готов для гарантированной работы любых ваших сайтов без танцев с бубном!**   
+>   Зарегистрируйтесь по моей ссылке и получите приоритетную поддержку при работе с моими разработками, и не только с ними.
+>   
+___ 
+
+
 
 ## Table of Contents
 
